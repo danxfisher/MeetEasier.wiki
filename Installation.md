@@ -11,7 +11,7 @@ These are slightly more in depth installation instructions.  Before beginning th
 ***
 
 ## General Installation
-1) Install (Node.js)[https://nodejs.org/en/] on your server.  This will give you the two terminal commands `node` and `npm`
+1) Install [Node.js](https://nodejs.org/en/) on your server.  This will give you the two terminal commands `node` and `npm`
 2) *Optional*: If you are working on a Windows Server without IIS, I like to install (cmder)[http://cmder.net/] as a console emulator.
 3) To ensure Node has installed correctly, you can type `node -v` and `npm -v` in your desired console (cmd, terminal, cmder, etc.).  It should return a version number to the console.
 4) Clone the repository or download the Zip file and unpackage it where you want the files to be served from.
