@@ -25,7 +25,7 @@ These are slightly more in depth installation instructions.  Before beginning th
     * `ui-react/package.json`
     * `ui-react/src/config/flightboard.config.js`
 9) Once you have your port configured the way you want it, in your console, navigate to `ui-react/` and type `npm run build`.  This will create your production ready files from your React.js source.
-10) Finally, in your console, navigate back to the root of the app and run `node server.js` to serve your app.
+10) Finally, in your console, navigate back to the root of the app and run the server by typing `node server.js` to serve your app.
     * In a production environment, you'd want to use a package like [forever](https://github.com/foreverjs/forever) to ensure your server runs continuously.
 
 ## IIS
