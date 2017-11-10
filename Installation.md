@@ -20,11 +20,11 @@ These are slightly more in depth installation instructions.  Before beginning th
 5) In your console at the root directory, type `npm install`.  This command will tell Node Package Manager (npm) to download and install all of the app's dependencies.
 6) In your console, navigate to the `ui-react/` folder.  This folder contains all of the source files for the React.js front end.
 7) Type `npm install` here as well.  This will download and install all of the dependencies for the React.js front end.
-    * By default, this app will run on port 8080.  If you would like to change the port, you'll have to change it in three locations:
+8) By default, this app will run on port 8080.  If you would like to change the port, you'll have to change it in three locations:
     * `server.js`
     * `ui-react/package.json`
     * `ui-react/src/config/flightboard.config.js`
-8) Once you have your port configured the way you want it, in your console, navigate to `ui-react/` and type `npm run build`.  This will create your production ready files from your React.js source.
+    Once you have your port configured the way you want it, in your console, navigate to `ui-react/` and type `npm run build`.  This will create your production ready files from your React.js source.
 9) Finally, in your console, navigate back to the root of the app and run `node server.js` to serve your app.
     * In a production environment, you'd want to use a package like [forever](https://github.com/foreverjs/forever) to ensure your server runs continuously.
 
