@@ -90,7 +90,7 @@ These are slightly more in depth installation instructions.  Before beginning th
     * `server.js`
     * `ui-react/package.json`
     * `ui-react/src/config/flightboard.config.js`
-    For a production web server, you would want the app to use port 80, this way you wouldn't have to include a port in the URL.  For the sake of this tutorial, we will leave our app configured on port 8080.
+        For a production web server, you would want the app to use port 80, this way you wouldn't have to include a port in the URL.  For the sake of this tutorial, we will leave our app configured on port 8080.
 17) Once you have your port configured the way you want it, in your terminal window, navigate to `MeetEasier/ui-react/` and type `npm run build`.  This will create your production ready files from your React.js source.
 18) To get the IP of your server, in a terminal window, type:
     ```
