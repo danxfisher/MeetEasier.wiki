@@ -33,7 +33,7 @@ These are slightly more in depth installation instructions.  Before beginning th
     ```
     $ sudo apt-get install -y nodejs
     ```
-4) To ensure Node has installed correctly, you can type `node -v` and `npm -v` in your desired console (cmd, terminal, cmder, etc.).  It should return a version number to the console.
+4) To ensure Node has installed correctly, you can type `node -v` and `npm -v` in your terminal window.  It should return a version number to the terminal.
     * When these instructions were created (Nov 11 2017), `node -v` should return `v8.9.1` and `npm -v` should return `5.5.1`.  These could be slightly different when you install but as long as you have node v8.x and npm v5.x or greater, you should be fine.
 5) Install `git`.  In a terminal window, type:
     ```
