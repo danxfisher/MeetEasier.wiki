@@ -16,7 +16,7 @@ These are slightly more in depth installation instructions.  Before beginning th
     $ sudo apt-get update
     ```
 2) Check to see if the command `curl` is installed by typing `curl`.
-  * If you receive the error:
+    * If you receive the error:
     ```
     The program 'curl' is currently not installed.  You can install it by typing: sudo apt-get install curl
     ```
@@ -34,7 +34,7 @@ These are slightly more in depth installation instructions.  Before beginning th
     $ sudo apt-get install -y nodejs
     ```
 4) To ensure Node has installed correctly, you can type `node -v` and `npm -v` in your desired console (cmd, terminal, cmder, etc.).  It should return a version number to the console.
-  * `node -v` should return `v8.9.1` and `npm -v` should return `5.5.1`
+    * `node -v` should return `v8.9.1` and `npm -v` should return `5.5.1`
 5) Install `git`.  In a terminal window, type:
     ```
     $ sudo apt-get install git
@@ -64,7 +64,7 @@ These are slightly more in depth installation instructions.  Before beginning th
     $ vi auth.js
     ```
 11) In `MeetEasier/config/auth.js`, replace the username, password, and domain placeholders with your credentials.
-  * If you have GUI access to the server, feel free to use any other text editor to edit this file.
+    * If you have GUI access to the server, feel free to use any other text editor to edit this file.
 12) Once this is complete, our server side installation and configuration is finished.
 13) In a terminal window, navigate to `MeetEasier/ui-react/`
 14) The user interface is built with React.js.  We will now need to install all of our front end dependencies.
