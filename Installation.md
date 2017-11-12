@@ -10,7 +10,17 @@ These are slightly more in depth installation instructions.  Before beginning th
 
 ***
 
-## General Installation
+## Linux Installation
+1) In a terminal window, type `sudo apt-get update`.
+2) Check to see if the command `curl` is installed by typing `curl`.
+  * If you receive the error:
+    ```
+    The program 'curl' is currently not installed.  You can install it by typing: sudo apt-get install curl
+    ```
+    Then you need to install `curl`.  To do this, in a terminal window, type: 
+    ```
+    $ sudo apt-get install curl
+    ```
 1) Install [Node.js](https://nodejs.org/en/) on your server.  This will give you the two terminal commands `node` and `npm`.
     * *Optional*: If you are working on a Windows Server without IIS, I like to install [cmder](http://cmder.net/) as a console emulator.
 2) To ensure Node has installed correctly, you can type `node -v` and `npm -v` in your desired console (cmd, terminal, cmder, etc.).  It should return a version number to the console.
