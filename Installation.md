@@ -63,6 +63,20 @@ These are slightly more in depth installation instructions.  Before beginning th
     ```
     $ vi auth.js
     ```
+    The auth.js file should look like this:
+    ```js
+    // expose our config directly to our application using module.exports
+    module.exports = {
+      // this user MUST have full access to all the room accounts
+      'exchange' : {
+        'username'  : 'SVCACCT_EMAIL@DOMAIN.COM',
+        'password'  : 'PASSWORD',
+        'uri'       : 'https://outlook.office365.com/EWS/Exchange.asmx'
+      },
+      // Ex: CONTOSO.COM, Contoso.com, Contoso.co.uk, etc.
+      'domain' : 'DOMAIN.COM'
+    };
+    ```
 11) In `MeetEasier/config/auth.js`, replace the username, password, and domain placeholders with your credentials.
     * If you have GUI access to the server, feel free to use any other text editor to edit this file.
 12) Once this is complete, our server side installation and configuration is finished.
