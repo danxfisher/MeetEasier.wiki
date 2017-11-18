@@ -101,7 +101,7 @@ These are slightly more in depth installation instructions.  Before beginning th
     * In a production environment, you'd want to use a package like [forever](https://github.com/foreverjs/forever) to ensure your server runs continuously.
     * To use the `forever` package, first install it by navigating to `MeetEasier/` in a terminal window and typing:
     ```
-    $ npm install forever -g
+    $ sudo npm install forever -g
     ```
     * Then, instead of typing `node server.js` in a terminal window to serve your app, instead type `forever start server.js`
 20) In the terminal window, you should now see `now we are cooking.`  This just means our server is running.
