@@ -79,37 +79,34 @@ These are slightly more in depth installation instructions.  Before beginning th
     ```
 11) In `MeetEasier/config/auth.js`, replace the username, password, and domain placeholders with your credentials.
     * If you have GUI access to the server, feel free to use any other text editor to edit this file.
-12) Once this is complete, our server side installation and configuration is finished.
-13) In a terminal window, navigate to `MeetEasier/ui-react/`
-14) The user interface is built with React.js.  We will now need to install all of our front end dependencies.
-15) In the terminal window within `MeetEasier/ui-react/`, type:
-    ```
-    $ npm install
-    ```
-16) By default, this app will run on port 8080.  If you would like to change the port, you'll have to change it in three locations:
+12) By default, this app will run on port 8080.  If you would like to change the port, you'll have to change it in three locations:
     * `server.js`
-    * `ui-react/package.json`
-    * `ui-react/src/config/flightboard.config.js`
-    
+        
     **Note:** For a production web server, you would want the app to use port 80.  This way you wouldn't have to include a port in the URL.  For the sake of this tutorial, we will leave our app configured on port 8080.
-17) Once you have your port configured the way you want it, in your terminal window, navigate to `MeetEasier/ui-react/` and type `npm run build`.  This will create your production ready files from your React.js source.
-18) To get the IP of your server, in a terminal window, type:
+13) If you want to change any of the wording for your displays, navigate to `MeetEasier/ui-react/src/config/`.  Here are two files that have all of your text customization should you need it.
+    * `flightboard.config.js`: All flightboard display text
+    * `singleRoom.config.js`: All single room display text
+14) After this, you're ready to create your build files.  To do this, go back to the root directory `MeetEasier/` and terminal, type:
+    ```
+    $ npm run build
+    ```
+15) To get the IP of your server, in another terminal window, type:
     ```
     $ ifconfig
     ```
-19) Finally, in your terminal window, navigate back to the root of the app, `MeetEasier/` and run the server by typing `node server.js` in a terminal window to serve your app.
+16) Finally, in your terminal window, navigate back to the root of the app, `MeetEasier/` and run the server by typing `npm start` in a terminal window to serve your app.
     * In a production environment, you'd want to use a package like [forever](https://github.com/foreverjs/forever) to ensure your server runs continuously.
     * To use the `forever` package, first install it by navigating to `MeetEasier/` in a terminal window and typing:
     ```
     $ sudo npm install forever -g
     ```
     * Then, instead of typing `node server.js` in a terminal window to serve your app, instead type `forever start server.js`
-20) In the terminal window, you should now see `now we are cooking.`  This just means our server is running.
-21) In a web browser, type the IP you got from **Step 18** and the port (in our case 8080):
+17) In the terminal window, you should now see `now we are cooking.`  This just means our server is running.
+18) In a web browser, type the IP you got from **Step 18** and the port (in our case 8080):
     ```
     http://YOUR_IP:8080
     ```
-22) MeetEasier should now be accessible and in the terminal window on the server, you should see Exchange Web Services data being retrieved.
+19) MeetEasier should now be accessible and in the terminal window on the server, you should see Exchange Web Services data being retrieved.
 
 ## IIS
 Coming soon
